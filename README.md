@@ -195,12 +195,6 @@ The Smart Scheduler uses **Topological Sorting (Kahn's Algorithm)** to:
 - **Input Validation** - Server-side validation
 - **SQL Injection Protection** - Entity Framework parameterized queries
 
-## 📱 Browser Support
-
-- **Chrome** 90+
-- **Firefox** 88+
-- **Safari** 14+
-- **Edge** 90+
 
 ## 🚀 Deployment
 
@@ -236,29 +230,6 @@ ASPNETCORE_ENVIRONMENT=Production
 # Frontend
 REACT_APP_API_URL=https://your-api-domain.com
 ```
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- **ASP.NET Core** - Microsoft's web framework
-- **React** - Facebook's UI library
-- **Entity Framework** - Microsoft's ORM
-- **Topological Sorting** - Graph theory algorithm
-
-## 📞 Support
-
-For support, email support@minipm.com or create an issue in the repository.
 
 ---
 
